@@ -4,8 +4,8 @@
   "description": "Node.js Express application boilerplate",
   "main": "src/server.ts",
   "scripts": {
-    "start": "ts-node src/server.ts",
-    "dev": "nodemon src/server.ts",
+    "start": "node init && ts-node src/server.ts",
+    "dev": "node init && nodemon src/server.ts",
     "openapi:generate": "ts-node scripts/generate-openapi.ts",
     "seed": "ts-node scripts/seed.ts",
     "clear:seeded-ptg": "ts-node scripts/clear-seeded-projects-tasks-goals.ts",
